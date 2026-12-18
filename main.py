@@ -1,0 +1,17 @@
+import os
+
+ENTRY = (
+    "Family update, 2 AM: fourth opening, same hopeful stare into my cold glow "
+    "— even the baking soda in the back has started judging you."
+)
+
+
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(ENTRY)
+
+
+if __name__ == "__main__":
+    main()
